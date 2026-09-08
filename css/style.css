@@ -25,6 +25,12 @@ body{
     border-radius: 5px;
 }
 
+/* Cor da Seleção de Texto */
+::selection{
+    background-color:#63e6be;
+    color:#232831;
+}
+
 /* Fontes e Tipografia */
 
 h1{
@@ -131,16 +137,23 @@ p{
     background-color: #222932;
     border-color: #426B60;
 }
-
-.card img{
-    display: block;
-
+.card-img{
     width: 100%;
-    height: 190px;
+    aspect-ratio: 16 / 9;
 
-    object-fit: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 
-    border-bottom: 1px solid #343B45;
+    background-color: #171C23;
+
+    overflow:hidden;
+}
+.card img{
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
 }
 
 .card-content{

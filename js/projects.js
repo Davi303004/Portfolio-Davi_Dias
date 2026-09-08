@@ -44,11 +44,11 @@ function renderProjects(projects){
         card.classList.add('card');
 
         card.innerHTML = `
-        <img
-            src="${resolvePath(project.image)}"
-            alt="${project.title}"
-            class="card-img">
-            
+        <div class="card-img">
+            <img
+                src="${resolvePath(project.image)}"
+                alt="${project.title}">
+        </div>    
         <div class="card-content">
             <div class="card-tags">
                 ${project.technologies.map(tech => `<span class="tag">${tech}</span>`).join('')}

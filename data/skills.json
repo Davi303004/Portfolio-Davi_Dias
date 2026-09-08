@@ -8,12 +8,12 @@
                 "proficiency": 90
             },
             {
-                "skill" : "Numpy",
+                "skill" : "NumPy",
                 "nivel" : "Intermediário",
                 "proficiency": 75
             },
             {
-                "skill" : "Mathplotlib",
+                "skill" : "Matplotlib",
                 "nivel" : "Básico",
                 "proficiency": 35
             },
