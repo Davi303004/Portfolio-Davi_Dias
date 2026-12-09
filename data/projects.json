@@ -54,7 +54,7 @@
             "SQLite"
         ],
         "github": "https://github.com/Davi303004/Py-ETL_Pipeline/blob/main/PP1-Pipeline%20ETL%20de%20Invent%C3%A1rio.ipynb",
-        "featured": true
+        "featured": false
     },
     {
         "id":"PP5",
@@ -70,6 +70,23 @@
         ],
         "github": "https://github.com/Davi303004/Py-ETL_Pipeline/blob/main/PP2%20-%20Compara%C3%A7%C3%A3o%20de%20Invent%C3%A1rios.ipynb",
         "featured": false
+    },
+    {
+        "id":"PP6",
+        "title": "AI Prompt Analytics",
+        "description": "Criando uma base de dados baseada em regras de negócio reais e criando um Dashboard analítico com métricas, filtros e gráficos para a visualização do desempenho, custos e ganhos gerados pela Inteligência Artificial.",
+        "image" : "assets/img/projects/PP6.png",
+        "technologies": [
+            "Python",
+            "Pandas",
+            "Streamlit",
+            "Plotly",
+            "Data Analysis",
+            "Data Visualization",
+            "Data Engineering"
+        ],
+        "github": "https://github.com/Davi303004/Py-Prompt_Analytics",
+        "featured": true
     }
     ]
 }
